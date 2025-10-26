@@ -1,0 +1,42 @@
+[package]
+name = "eth_trade_mcp"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Async runtime
+tokio = { version = "1.0", features = ["full"] }
+
+# Ethereum client
+ethers = { version = "2.0", features = ["ws", "rustls"] }
+
+# JSON-RPC and serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Decimal precision for financial calculations
+rust_decimal = { version = "1.32", features = ["serde-with-str"] }
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Error handling
+anyhow = "1.0"
+thiserror = "1.0"
+
+# HTTP client for price APIs
+reqwest = { version = "0.11", features = ["json"] }
+
+# Environment variables
+dotenv = "0.15"
+
+# UUID for request IDs
+uuid = { version = "1.0", features = ["v4", "serde"] }
+async-trait = "0.1.89"
+axum = "0.8.6"
+tower-http = { version = "0.6.6", features = ["cors"] }
+
+# MCP SDK for Rust
+rmcp = { version = "0.8.0", features = ["server", "transport-io"] }
+schemars = { version = "0.8", features = ["derive"] }

@@ -1,0 +1,63 @@
+# Rust 编译产物
+/target/
+**/*.rs.bk
+*.pdb
+
+# Cargo 锁文件（对于库项目通常不提交，但对于应用程序可以提交）
+# 这里保留 Cargo.lock 因为这是一个应用程序项目
+# Cargo.lock
+
+# IDE 和编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统生成的文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 日志文件
+*.log
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 临时文件
+*.tmp
+*.temp
+
+# 测试覆盖率报告
+coverage/
+*.profraw
+
+# 调试文件
+*.dSYM/
+
+# 本地配置文件
+config.local.*
+
+# 依赖目录
+node_modules/
+
+# 备份文件
+*.bak
+*.backup
+
+# 编译器生成的文件
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
+
+# 文档生成目录
+/doc/target/
